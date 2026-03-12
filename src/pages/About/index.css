@@ -1,0 +1,64 @@
+/* ABOUT SECTION */
+
+.about-section{
+  padding:90px 20px;
+  background:#f8fafc;
+}
+
+/* CONTAINER */
+
+.about-container{
+  max-width:900px;
+  margin:auto;
+  background:white;
+  padding:50px;
+  border-radius:12px;
+  box-shadow:0 6px 25px rgba(0,0,0,0.05);
+}
+
+/* HEADINGS */
+
+.about-container h1{
+  font-size:36px;
+  margin-bottom:20px;
+  color:#1e293b;
+}
+
+.about-container h2{
+  margin-top:35px;
+  margin-bottom:10px;
+  color:#334155;
+}
+
+/* PARAGRAPH */
+
+.about-container p{
+  line-height:1.7;
+  color:#475569;
+}
+
+/* LIST */
+
+.about-container ul{
+  margin-top:10px;
+  padding-left:20px;
+}
+
+.about-container li{
+  margin-bottom:8px;
+  color:#475569;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.about-container{
+  padding:30px;
+}
+
+.about-container h1{
+  font-size:28px;
+}
+
+}
